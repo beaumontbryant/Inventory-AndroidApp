@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="#F8FAFC">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Inventory" android:textSize="32sp" android:textStyle="bold" android:textColor="#245B4E" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Manage your current stock" android:textColor="#475569" android:textSize="16sp" android:layout_marginBottom="24dp" />
+        <TextView android:id="@+id/textStockTotal" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="#E4EEE9" android:padding="16dp" android:text="Items in stock: 0" android:textColor="#245B4E" android:textSize="20sp" android:textStyle="bold" android:layout_marginBottom="24dp" />
+        <TableLayout android:id="@+id/inventoryTable" android:layout_width="match_parent" android:layout_height="wrap_content" android:stretchColumns="0">
+            <TableRow android:background="#245B4E" android:padding="12dp">
+                <TextView android:text="Item" android:textColor="#FFFFFF" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:text="Qty" android:textColor="#FFFFFF" android:textStyle="bold" android:paddingEnd="16dp" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:text="Action" android:textColor="#FFFFFF" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </TableRow>
+        </TableLayout>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:text="Add New Item" android:textSize="22sp" android:textStyle="bold" android:textColor="#245B4E" />
+        <EditText android:id="@+id/editItemName" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:hint="Item name" android:inputType="textCapWords" android:imeOptions="actionNext" android:textColor="#334155" android:textColorHint="#64748B" android:layout_marginTop="8dp" />
+        <EditText android:id="@+id/editQuantity" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:hint="Quantity" android:inputType="number" android:imeOptions="actionDone" android:textColor="#334155" android:textColorHint="#64748B" android:layout_marginBottom="16dp" />
+        <Button android:id="@+id/buttonAddItem" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="+ Add Item" android:backgroundTint="#245B4E" android:textColor="#FFFFFF" />
+        <Button android:id="@+id/buttonNotifications" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:layout_marginTop="8dp" android:text="Notification Settings" android:backgroundTint="#E4EEE9" android:textColor="#245B4E" />
+        <Button android:id="@+id/buttonLogout" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="Log Out" android:backgroundTint="#E4EEE9" android:textColor="#245B4E" />
+    </LinearLayout>
+</ScrollView>
